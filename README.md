@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/32249681/README.md)
-
 ![Logo](https://i.postimg.cc/7PBb6gHc/lexiqo-vidredagovano.png)
 
 # [Lexiqo frontend](https://lexiqo.space) 
