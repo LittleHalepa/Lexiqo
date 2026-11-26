@@ -63,14 +63,13 @@ To run this project, you will need to add the following environment variables to
 
 `VITE_GITHUB_CLIENT_ID`
 
-# [Lexiqo backend](https://github.com/LittleHalepa/Lexiqo-backend.git) 
-
 ## Roadmap
 
 - Additional modes
 - AI integration 
 - Live competition mode
 
+[Lexiqo backend](https://github.com/LittleHalepa/Lexiqo-backend.git) 
 
 ### Thank you for checking out Lexiqo!
 
